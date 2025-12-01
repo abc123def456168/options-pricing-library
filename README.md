@@ -1,5 +1,7 @@
 # options-pricing-library
+
 inital upload: 11/30/25
+
 For this semester’s project, I chose option pricing due to my interest in quantitative finance.
 
 Part 1.1: European Option Pricing
